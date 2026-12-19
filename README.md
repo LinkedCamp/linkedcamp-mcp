@@ -13,6 +13,8 @@
   <a href="https://aiagentslisting.com/mcp/linkedcamp-mcp"><img src="https://aiagentslisting.com/linkedcamp-mcp/badge.svg?claim=81588834d60d6bc68e170037a459fa47" alt="Linkedcamp Mcp on AI Agents Listing"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-linkedcamp-linkedcamp-mcp-5c845ce6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-linkedcamp-linkedcamp-mcp-5c845ce6)
+
 <p align="center">
   <a href="https://docs.linkedcamp.com/mcp/overview">Documentation</a> ·
   <a href="https://www.linkedcamp.com/mcp?utm_source=github-linkedcamp-mcp&utm_medium=referral&utm_campaign=mcp-directory">Product page</a> ·
